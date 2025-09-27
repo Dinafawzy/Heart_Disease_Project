@@ -1,0 +1,37 @@
+Supervised Models Performance:
+
+Logistic Regression:
+  Accuracy: 0.8688
+  Precision: 0.8125
+  Recall: 0.9286
+  F1: 0.8667
+  ROC-AUC: 0.9513
+
+Decision Tree:
+  Accuracy: 0.7213
+  Precision: 0.6571
+  Recall: 0.8214
+  F1: 0.7302
+  ROC-AUC: 0.7289
+
+Random Forest:
+  Accuracy: 0.9016
+  Precision: 0.8438
+  Recall: 0.9643
+  F1: 0.9000
+  ROC-AUC: 0.9556
+
+SVM:
+  Accuracy: 0.8688
+  Precision: 0.8333
+  Recall: 0.8929
+  F1: 0.8621
+  ROC-AUC: 0.9437
+
+Unsupervised Models:
+  KMeans ARI: 0.4381
+  Hierarchical ARI: 0.1461
+
+Notes:
+- Metrics are from a single test split (80/20).
+- For production use, run cross-validation and include confidence intervals.

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Data (ignore raw/large files, but keep cleaned)
+data/raw/
+*.zip
+
+# Models (optional: remove this line if you want to share your .pkl)
+models/*.pkl
+
+# Results (images and CSVs generated during training)
+results/*.png
+results/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
